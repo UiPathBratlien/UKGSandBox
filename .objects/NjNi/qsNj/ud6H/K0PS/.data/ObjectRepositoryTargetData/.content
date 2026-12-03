@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YRjGzK4Ot0SVdrJ5hSjAnA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/wfd/home" DesignTimeRectangle="1005, 377, 195, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='manageTimecardsTile-tile-title' tag='UKG-SECTION-HEADER' /&gt;&lt;webctrl shadowhostid='manageTimecardsTile-tile-title' tag='H3' /&gt;" Guid="1336a5d9-531c-4326-90c8-941743041a1d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Time overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6295a79d6d64dc946ed886b0da5b0808.jpg" xmlns="">0MCmquApv1U24PFHXo_n20w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

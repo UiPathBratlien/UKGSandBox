@@ -1,0 +1,200 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>UKGSandbox.Core</name>
+    </assembly>
+    <members>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_BusinessStructure(System.String,System.Boolean)">
+            <summary>
+            Invokes the API-BusinessStructure.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_CleanUP(System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-CleanUP.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Create_Employee(System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Create Employee.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Create_Employee_Form(System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Create Employee Form.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Create_Schedule(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Create Schedule.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Run(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API_Run.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Run___Data_Driven(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API_Run - Data Driven.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Run_iN_oUT(System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API_Run iN oUT.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_UpdateTimecard(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-UpdateTimecard.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Validate_Totals(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Validate Totals.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Validate_Totals___v1(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Validate Totals - v1.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Validate_Totals___v2(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Validate Totals - v2.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Validate_Totals___v3(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Validate Totals - v3.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.API_Validate_Totals___v5(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the API-Validate Totals - v5.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.APiGetToken(System.Boolean)">
+            <summary>
+            Invokes the APiGetToken.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.CleanUP(UiPath.Core.UiElement,System.Boolean)">
+            <summary>
+            Invokes the CleanUP.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.CoverageMergeHelperWorkflow(System.String,System.Int64,System.Boolean)">
+            <summary>
+            Invokes the CoverageMergeHelperWorkflow.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.Create_Employee(System.Boolean)">
+            <summary>
+            Invokes the Create Employee.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.FillOutTimecard(System.String,System.String,System.String,UiPath.Core.UiElement,System.Boolean)">
+            <summary>
+            Invokes the FillOutTimecard.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.LogOff(UiPath.Core.UiElement,System.Boolean)">
+            <summary>
+            Invokes the LogOff.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.LogOn(System.String,System.Boolean)">
+            <summary>
+            Invokes the LogOn.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.Navigate_to_Scheduler(UiPath.Core.UiElement,System.Boolean)">
+            <summary>
+            Invokes the Navigate to Scheduler.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.NavigateTOManageTimecards(System.String,UiPath.Core.UiElement,System.Boolean)">
+            <summary>
+            Invokes the NavigateTOManageTimecards.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.PerformanceTestingBootloaderWorkflow(System.String,System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Boolean)">
+            <summary>
+            Invokes the PerformanceTestingBootloaderWorkflow.cs
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.SchedulePlannerSchedule(System.String,UiPath.Core.UiElement,System.Boolean)">
+            <summary>
+            Invokes the SchedulePlannerSchedule.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.Scheduler(System.String,UiPath.Core.UiElement,System.String,System.Boolean)">
+            <summary>
+            Invokes the Scheduler.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.TableExtract(System.Int32,System.Boolean)">
+            <summary>
+            Invokes the TableExtract.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.TestCase(System.Boolean)">
+            <summary>
+            Invokes the TestCase.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.Timecard(System.String,System.String,System.String,UiPath.Core.UiElement,System.String,System.Boolean)">
+            <summary>
+            Invokes the Timecard.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.TimeCardTable(System.Boolean)">
+            <summary>
+            Invokes the TimeCardTable.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.Validate_compliant_paid_break_less_than_or_equal_to__20_mins(System.Boolean)">
+            <summary>
+            Invokes the Validate compliant paid break less than or equal to  20 mins.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:UKGSandbox.WorkflowRunnerService.Validate_paid_break___Timecard(System.String,System.String,System.String,UiPath.Core.UiElement,System.String,System.Boolean)">
+            <summary>
+            Invokes the Validate paid break - Timecard.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+    </members>
+</doc>

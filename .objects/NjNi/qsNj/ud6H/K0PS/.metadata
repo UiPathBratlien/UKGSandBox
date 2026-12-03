@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Manage Timecards",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "K0PSUYbROUi9tho0OI8zPg",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/K0PSUYbROUi9tho0OI8zPg",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/ud6Hz5jjWEe10JHxrsWuCQ",
+  "Created": "2026-06-04T03:19:23.2177864Z",
+  "Updated": "2026-06-04T03:19:23.2177864Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

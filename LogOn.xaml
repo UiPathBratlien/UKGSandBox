@@ -1,0 +1,197 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="LogOn" this:LogOn.ApplicationUrl_In="https://validator-learn33.cfn.mykronos.com" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="ApplicationUrl_In" Type="InArgument(x:String)" />
+    <x:Property Name="Browser_Out" Type="OutArgument(ui:UiElement)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>LogOn_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.Testing</x:String>
+      <x:String>UiPath.Testing.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.Testing</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="LogOn" sap:VirtualizedContainerService.HintSize="1560.6666666666665,1508" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="UName" />
+      <Variable x:TypeArguments="ss:SecureString" Name="PW" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="UKGpbuipath" CacheStrategy="None" DisplayName="Get Credential" FolderPath="Sandboxes/Bratlien" sap:VirtualizedContainerService.HintSize="452,176.66666666666666" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[PW]" Username="[UName]" />
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome UKG  Sign in" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,1308.6666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="a5aa6b78-0e52-49e4-9358-7f8b57846383" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1114" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="HeaderString" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Welcome, come on in!'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="Simulate" ScopeIdentifier="a5aa6b78-0e52-49e4-9358-7f8b57846383" Text="[UName]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="welcome-eval.ukg.net/u/login" ContentHash="eK9tqI3giEO2OF510pEVCw" DesignTimeRectangle="808, 500, 320, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='username' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='input c90ff20fb c51b05981' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='                               Username or email                                                            *                             ' aria-labelledby='username-label' name='username' /&gt;" Guid="c58e56fd-395b-4f60-a85d-c4c7ef963da8" InformativeScreenshot="204f86161f2a8c313b3418da80c7c22b.jpg" IsResponsive="True" Reference="y0NRD86paUevHWA3L8qA8w/TgkJMcZmS0munRHZ4TiE9w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UKG | Sign in' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="808, 412, 320, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='c410da512 c834064c5' aaname='Welcome, come on in!' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Welcome, come on in!' /&gt;" Guid="0b3727bf-515b-453a-9779-35f4b32670e8" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'INPUT password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="a5aa6b78-0e52-49e4-9358-7f8b57846383" SecureText="[PW]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="welcome-eval.ukg.net/u/login" ContentHash="vrBMj3xsXkCykjHHEfdRUQ" DesignTimeRectangle="809, 565, 274, 52" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='input c90ff20fb c91d92f51' aaname='                             Password                                                        *                           ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' /&gt;" Guid="b264f4a6-c015-424f-b33b-2949e753c0db" InformativeScreenshot="6be1edac22446237759a466ad19fb6cb.jpg" Reference="y0NRD86paUevHWA3L8qA8w/N0GVCSiLBkCW_SlieB544Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UKG | Sign in' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Sign in'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,195.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a5aa6b78-0e52-49e4-9358-7f8b57846383" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="welcome-eval.ukg.net/u/login" ContentHash="btwLbJAlXEGcDelP9kxjIg" DesignTimeRectangle="808, 718, 320, 52" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="aceccbfe-ea1e-4418-ae48-3d2659b348dc" InformativeScreenshot="8766484176ee596f14aec60c844e0bab.jpg" Reference="y0NRD86paUevHWA3L8qA8w/jGICiMPH-EyGgn02y8DseA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UKG | Sign in' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Get Text 'Edit tiles'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,143.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="a5aa6b78-0e52-49e4-9358-7f8b57846383" TextString="[HeaderString]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="validator-learn33.cfn.mykronos.com/wfd/home" ContentHash="_vIdWSxOrkSYuv9o_c07-g" DesignTimeRectangle="144, 297, 1688, 47" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='modern-content' parentid='homePage' tag='DIV' /&gt;" Guid="a302ab4c-544e-4d02-bb98-2989ca016f27" InformativeScreenshot="47a59a8e1cd7bb00ba589cd3d90f5889.jpg" Reference="y0NRD86paUevHWA3L8qA8w/yQULuVKUz0q8L4zYZ11Bcg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Time overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uta:VerifyExpressionWithOperator KeepScreenshots="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" AlternativeVerificationTitle="Home page contains Greeting?" ContinueOnFailure="True" DisplayName="Verify Expression with Operator" sap:VirtualizedContainerService.HintSize="416,219.33333333333334" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_1" Operator="Contains" OutputMessageFormat="{}{LeftExpressionText}(with value {LeftExpression}){Operator} {RightExpressionText}(with value{RightExpression}) Has result {Result}" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="True">
+              <uta:VerifyExpressionWithOperator.FirstExpression>
+                <InArgument x:TypeArguments="x:String">[HeaderString]</InArgument>
+              </uta:VerifyExpressionWithOperator.FirstExpression>
+              <uta:VerifyExpressionWithOperator.SecondExpression>
+                <InArgument x:TypeArguments="x:String">["Edit"]</InArgument>
+              </uta:VerifyExpressionWithOperator.SecondExpression>
+            </uta:VerifyExpressionWithOperator>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.OutUiElement>
+        <OutArgument x:TypeArguments="ui:UiElement">
+          <VisualBasicReference x:TypeArguments="ui:UiElement" ExpressionText="Browser_Out" sap2010:WorkflowViewState.IdRef="VisualBasicReference`1_1" />
+        </OutArgument>
+      </uix:NApplicationCard.OutUiElement>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-1928, -8, 1936, 1048" BrowserType="Chrome" ContentHash="Xa3V5mNzT0-4jUsouuRKrg" IconBase64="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" InformativeScreenshot="96a72bf16dfe7027821bdce38e742190.jpg" Reference="y0NRD86paUevHWA3L8qA8w/cR4bwnQqW0WAg2EJEP5U5A" Selector="&lt;html app='chrome.exe' title='UKG | Sign in' /&gt;" Url="[ApplicationUrl_In]" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

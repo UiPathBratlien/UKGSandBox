@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Name (0239) Sun 531 -…",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "_XDjg_n3ykGHCSSDSyi8JQ",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/_XDjg_n3ykGHCSSDSyi8JQ",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T01:42:49.8748493Z",
+  "Updated": "2026-06-04T01:57:35.627428Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

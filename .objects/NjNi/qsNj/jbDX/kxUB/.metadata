@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Schedule planner",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kxUBHQS2ZUSJGUEOz6MZmw",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/kxUBHQS2ZUSJGUEOz6MZmw",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/jbDXQFovZ0yC7BNxt5LLYw",
+  "Created": "2026-06-04T01:31:37.9845279Z",
+  "Updated": "2026-06-04T01:31:37.9845279Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

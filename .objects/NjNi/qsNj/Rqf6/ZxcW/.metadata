@@ -1,0 +1,17 @@
+﻿{
+  "Name": "ShiftTotal",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "ZxcWQEEXRkCwBny7HNe1YQ",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/ZxcWQEEXRkCwBny7HNe1YQ",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw",
+  "Created": "2026-06-04T05:11:34.409636Z",
+  "Updated": "2026-06-04T05:12:20.2819138Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

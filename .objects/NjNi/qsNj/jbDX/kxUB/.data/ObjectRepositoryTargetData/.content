@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mz2lffThykW9NWi1--pkFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/schedule" DesignTimeRectangle="154, 197, 1598, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='SPAN' type='' class='navbar-title ng-binding' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="9bb692c7-23f4-444b-8807-4bb9e8f30920" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Schedule planner' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="72, 204, 62, 25" ElementType="Icon" FullSelectorArgument="&lt;webctrl aaname='Back to home' tag='IMG' /&gt;" Guid="00584882-0a9d-4f37-b3d8-6229f1e374a9" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1a6d6f2bdd177b3b2416d2b1d6c0d1a4.jpg" xmlns="">0z4vl-qIr2Eu4V_j72JRRXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

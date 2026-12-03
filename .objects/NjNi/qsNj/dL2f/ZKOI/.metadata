@@ -1,0 +1,17 @@
+﻿{
+  "Name": "MOnday_OutPunch",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "ZKOI9tz9x0uIdQGak-4mvA",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/ZKOI9tz9x0uIdQGak-4mvA",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/dL2fQ10h5k-klyIfPArvaw",
+  "Created": "2026-06-04T03:23:59.6578119Z",
+  "Updated": "2026-06-04T03:24:17.2607007Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

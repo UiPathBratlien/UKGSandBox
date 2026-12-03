@@ -1,0 +1,17 @@
+﻿{
+  "Name": "DayOfWeekMonday",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "uzNpBeOzn0q1YZcNmrHvfA",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/uzNpBeOzn0q1YZcNmrHvfA",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T02:39:43.7926175Z",
+  "Updated": "2026-06-04T02:39:54.7506805Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

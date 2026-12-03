@@ -1,0 +1,12 @@
+{
+  "dataVariationFileInfo": [
+    {
+      "filePath": ".variations\\API_Run - Data Driven.json",
+      "dataVariationType": "File"
+    },
+    {
+      "filePath": ".variations\\API_Run iN oUT.json",
+      "dataVariationType": "File"
+    }
+  ]
+}

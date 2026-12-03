@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Apply",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "W99mOFh8yUiKBxkp4ZMGfg",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/W99mOFh8yUiKBxkp4ZMGfg",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T02:12:01.773794Z",
+  "Updated": "2026-06-04T02:12:01.773794Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

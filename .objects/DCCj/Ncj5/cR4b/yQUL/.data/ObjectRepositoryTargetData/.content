@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_vIdWSxOrkSYuv9o_c07-g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/wfd/home" DesignTimeRectangle="144, 297, 1688, 47" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='modern-content' parentid='homePage' tag='DIV' /&gt;" Guid="a302ab4c-544e-4d02-bb98-2989ca016f27" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Time overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="47a59a8e1cd7bb00ba589cd3d90f5889.jpg" xmlns="">0QeEKCZpRpk-kXktqu99bkw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

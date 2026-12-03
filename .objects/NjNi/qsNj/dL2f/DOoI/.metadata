@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Calc Totals",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "DOoIBHbMQEu4Iie1UPuc8w",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/DOoIBHbMQEu4Iie1UPuc8w",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/dL2fQ10h5k-klyIfPArvaw",
+  "Created": "2026-06-04T03:33:45.5235843Z",
+  "Updated": "2026-06-04T03:39:34.4883263Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Time administration",
+  "Type": "Element",
+  "Id": "o3HIM4qPykaLpR8MSKj9EA",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/o3HIM4qPykaLpR8MSKj9EA",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/ud6Hz5jjWEe10JHxrsWuCQ",
+  "Created": "2026-06-04T01:29:12.8067624Z",
+  "Updated": "2026-06-04T01:29:12.8067624Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

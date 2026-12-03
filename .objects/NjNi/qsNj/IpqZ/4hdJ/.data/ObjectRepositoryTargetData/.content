@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WZ9ufvWh0kSUbNS8qPSbdg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/schedule" DesignTimeRectangle="1674, 731, 70, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='krntime_end_0_inptext_label' tag='INPUT' type='text' class='timeSelector timeInputText krn-common-focus ng-pristine ng-untouched ng-valid ng-isolate-scope ng-not-empty ng-valid-required input-mini' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8f29ff43-cefa-4dda-a9d9-9418504b506f" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Schedule planner' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1674, 703, 106, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='End Time' parentid='segment-0' tag='LABEL' type='' class='col-md-4 small-content ng-binding' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='End Time' /&gt;" Guid="a794a03e-0b2b-4673-a299-310e57ccb95b" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e66857a28445691b5a571242cd6cb6f2.jpg" xmlns="">0vyuc6pIPOkaiSUtavIZFyw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

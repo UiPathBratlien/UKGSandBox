@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Employee timecards",
+  "Type": "Screen",
+  "Id": "Rqf6JPr0_E-wFeSz9g7DSw",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/qsNjuZY6M02n-1nOHK_GWQ",
+  "Created": "2026-06-04T04:20:43.3651925Z",
+  "Updated": "2026-06-04T04:20:43.3651925Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

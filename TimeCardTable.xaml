@@ -1,0 +1,176 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="TimeCardTable" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="TimeCardTable_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="TimeCardTable" sap:VirtualizedContainerService.HintSize="1402.6666666666665,1280.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome Employee timecards" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,1258" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="5727d00b-e04a-4aa6-b73d-6610fe8786c7" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1063.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="row_number">
+                <Variable.Default>
+                  <Literal x:TypeArguments="x:String">1</Literal>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="x:String" Default="0" Name="inpunch_row" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[inpunch_row]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">["1"]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'SPAN 0_inpunch(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="SameAsCard" ScopeIdentifier="5727d00b-e04a-4aa6-b73d-6610fe8786c7" Text="2[k(enter)]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="validator-learn33.cfn.mykronos.com/timekeeping" ContentHash="3JI8X7wya0qJ5EnGOynZgg" DesignTimeRectangle="580, 376, 165, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='{0}_inpunch' /&gt;&quot;, inpunch_row)]" Guid="d9e68a01-90a2-4169-81d1-b57608dfc9b8" InformativeScreenshot="85a0e4f689b3150ca1e7a75690ad0ff8.jpg" Reference="y0NRD86paUevHWA3L8qA8w/Lzn5B4uhQk2aHeUXnfdspA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Employee timecards' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayBefore="1" DisplayName="Type Into 'SPAN 0_outpunch'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="5727d00b-e04a-4aa6-b73d-6610fe8786c7" Text="[inpunch_row  &amp; &quot;[k(enter)]&quot;]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="validator-learn33.cfn.mykronos.com/timekeeping" ContentHash="6HnPz7F_Nk2p9lqDgD-NfQ" DesignTimeRectangle="746, 376, 165, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='{0}_outpunch' /&gt;&quot;, inpunch_row)]" Guid="fdc61b31-e8ec-438e-a2dd-86743946a15f" InformativeScreenshot="485b21bcf58d61959294235e8936b902.jpg" Reference="y0NRD86paUevHWA3L8qA8w/_uPBRYVDKUaQtymu1LQA9g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Employee timecards' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'DIV 1_add'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="334,163.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5727d00b-e04a-4aa6-b73d-6610fe8786c7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="validator-learn33.cfn.mykronos.com/timekeeping" ContentHash="CBtKacZn7Uu6n2ixUwjFNA" DesignTimeRectangle="9, 416, 38, 40" ElementVisibilityArgument="Interactive" Guid="1140b644-5657-4d44-9251-8cee6cc5466f" InformativeScreenshot="9e0acd2401ec3198b81d9d8b046478a6.jpg" Reference="y0NRD86paUevHWA3L8qA8w/qTngym-l5UKfXyuDOFOFEg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Employee timecards' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.FullSelectorArgument>
+                    <InArgument x:TypeArguments="x:String">
+                      <VisualBasicValue x:TypeArguments="x:String" ExpressionText="string.Format(&quot;&lt;webctrl id='{0}_add' /&gt;&quot;, Row_number)" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                    </InArgument>
+                  </uix:TargetAnchorable.FullSelectorArgument>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[inpunch_row]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-1928, -8, 1936, 1048" BrowserType="Chrome" ContentHash="5VimCL3Hp0C8TLdAfuhq1Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAJOgAACToAYJjBRwAABB7SURBVGhDvZcJWJTl2scxrcxS0VTQBEdEVBZlcQ1lUxZXyFwrl+q7vuw7lee0pyn6lS2KgqigAuJuLqipnewoDDLsAwzrsIgsiggCM0BZ6ozP/1z38y7MTOaprr7vua7fdd/P/bwz7+9+3od31MrqLxi9e3S3XmLbf+VnTnaRiW4jzuQ9P7a2epq7vjlgPJoDJqDax0OvnuJae8ZzlPKzkXaRwQOtw4b2fELx9DN9+gbPXrh809bEs4eTVBU/pFV3/qCq7jxyWlX+5bb9Z0LmLFz2TO8+fS3v95cMkn7Dzmb1GXcnpSQqRJPcX5oLNPl7cRrmzkBh5G6Wkln/IFV9E2n5t6DKb4KqoAnpmiZkaJqRWdiMrKJmpOZe/+UfH34e1f/ZgTaWDn9qkPgHiiHhV6eN0zX7ezEu5udpHkncX4imNeLqm6vYFVU1UvNu4UpeEzKL25CWdwsqjSQvkFV0m5NdfBs5JbeRkl3T4RswM9TS5w+NDxSDw6/KR0Pa0S45XvP1ZNJO3/L1ZLd8Pfi80X88ijdthTL3JpdPy2+CMucGjp5OQ06pDukFjZzs4laoy/TILGxCdnELckpakEuUErfZ66ve+7Rbt27dLN0eOei8Jo930dBuckjQIkqiPPp54Zafpwhd44WKd9+DUt2IVDXt/C2kF97GpYwaBAcG4cDxy1BX3IFa2wFV3nWsXf8VrqivQ13WRtJQl7ZAXdaCPG0r8rWtmDf/pVctHX9zLLIZsKJq6ji9LOjnyYW6RE1lRXw90Uj4eLBGH3dW/fqrUGbfEI8N0Yic0nYkXcjBSEcnhASFICu3FBdTNAgKnInQeS+goLKDHx1qIM9EvqC8FbklTfcne/sFWrr+arw/zDZckpXEpN0lOSG6C9FXWOfyPu6s0ddDjJ5QJ54W5PPp6FADN6GpuoOI6IOYM8Mbp2I/hPrCZqjObMGEcS549fW3UVrzM3KKm7m8JE5oKlpRWNmGyJhDZy19zcZ79rbhprsryQg7K+Y+Hnx+c5ooTLmPB4ev+XigfnYAUtWNorz4pim4hexSPc7/kIWzez5A+N9fxv+sfBEn9qxH4tZ38NEnn6Gs7i5ySppleUm8sKJNiJWtbOAg28GW3nwssnl2RSOXMjkO4lwQFQXFKEi7UyNCPnUck2LZR2uF16T0iixs5qgKGlFaew8bN3yBQQMHw8nJFR5ubjhzMBJ5JQ1Qa9uQr20xl69sQ1FlG4qrCB0WLX11laU7/4Mtn+Km44LT3BlJkKjprgrS7qKoEBuknDfhjoZpArnf/MBU+beQXiDI05uG3u+ZRc3ILW3DpYxqLJgbgmmTvLB06XKkZNWgsKqTHx1Bvku8SBQvuSqwZ9/Ji5b+VjmTnGvNdpGEKBeFTCPPvccySVZmKjGOR1X6NXn3s4pauHBy5jXklrYir+JHXEnLhvKbDTge/Q4uJWfwo5NX2sTFTeX5rovipUS1DtmaunYz+XftbMLlXbQQNxckOROoCYvaDTGm517nv6y0+/TreiG5FKe/V+NSehX+lV6F84cjoDy6Dse2/Q1Z+dUouHoHmvJWFPJjozPbdUm87BqhR6G26a4s/8SAXoot//Dr2k3vseyG91ihAVmoK6c1HiWed2MNId7oSIjF3QI1DI03QYOkCfpRSstrwKnvcnDyQhZOXMjG8aSLuHx0I5J2rUbiV6tQmJuK4sJCUbxDPutcvlqUr9ZBe02P8ho9cgtNnoBiled+n/1hKJg1Qd49c0FR2HusiJSPw60FIVz6YYPOMp15OjLKnFocP5eBU99lIemfOTh5Lh2n48IRt/ElnIp5H6XKWJSkxKAkMwnFZddQcrW9a9f5zuuhrRHkK2rb8X2yukLY/Wd7KTyPzofX0fl48/MgWez6824W0gLXJaa4Mn3U13jQ2Wkm3ahnuFB4D3HKu7iYp0NW8W1k0Y9SWQvOJxfixLl0JF3IxInzOYiPXI+dH89H3Oa/oywtESWpCShJ2YWStEMovdqGsmo933FBvJ2LV9S1o7KuAzFxR4Tfgv4+9ivdj4QyjyNh8DzyAv65cJIo6MZ4fF7CjUtTXj/FlbXHx5iJn9fcw6r9P2FCeDsmbujgcc0RPYpL21BU2ooirY5+RXkDh05ewoGTSuyO3oyPVgRg4/uvoTr7AIqVcTJllTegrelEeY1O3vVKUb6qvgNLX3lNeI2O3uSvcT8cykieGlm+OUSQFaXrJ5O0G+olprhBF/WVyY4/wBuJgvj4De2YsKEd4ykPb4d/RCvitbVI0t5ASsVtpGmuI37/WURH70fktkR8sX4jXp07Ebu+eAdV2QdRmLwHmkuxKE6OQUXFVWhrfoS2uhXlNW2oqNXzBkj+6vUODLUbpuDHZ9yheWzc4VDmcTgM7ofDQHHnG96sfrILq5/iyoUprxPnDWFBTDo2JD83slMWJrzWd0HzwOQyhGrVWFyhwdLcdCxIOoElBxKxbHccXv96M16eNw0ndn2E+ox4lCn34GpWIkqUu1CYn4n6VuCmjuFGG1B324Dqm3dQeb0dDZUXYP30Y9ZWfbxsQt0PhcIS74R5KPNxY3WTSJyacAXFuknO7McLZ+Xd/+99P8Jrvd6EdniFt8PTpDY5ohkLSgrwojYf88vzEVamxqycVASlfIcZ35/B0lfm4LXdW/DNlSO4cjoCO/73LbyxeC4WhQRi9Wv/hS0bNuGb/cegupyFyrIbaGrQ416OH5bP7LvSashLLpHjDs6DQCiP1MDYg3PZV29Pk6VrJ7mgdrILGl4IkuXPae5x0YcjNCHhu/86FpYXYKE2X4jlGiwsVWNeXjoWxUZgzsWzCM5UIuziWQQcTkTwvj2YvXsHAiO/RsDn6zH90w8xe/NnWHXxHLSat2HIHI2t7wyKshrx8RTl2APz4HZgLjNtwu3AHEb1nEB3cHmRtm1fyg3M3toBj3X6Ltab5A8h4Pg1Lr9Am8/hjVRosPBqMRZXarCoQoMFVUVYUqfF4rpyLKovx+IblVjSUIXFN6qwqL4CRwrXwZAxihkyRiPpy6FnrcZETK8de2AuHobb/jls6abprHbCGFYzYQyrneiMX/JzuXzFLSPc1+k5JCflj0YH790NmF8kPAmpEbkhkQVleQKlapllJWnIyVkMQ8ZIRhgznHDt1PBaK9f9s9nY/XNBuHHm8JzqlFPtXKgHb6BmorP8zk/R3se4dTqBT8W4TsdFhWhaM63r4fXFbcy8pBVkpWPFm+h6OqZsKoxDU+ZkGNIdmSF9JI/GDEe0fD9cb+WWOAeuibMZxd9ienQIasaPZte8RjHp+MSm/IKxn+pkJFmz2kNy3qyYT4puRMDxGryhqcQ718rwSkUhXtFm4u3SC/i8KIEdK/gExTlzQbKGdAdmTB8BY7ojn/M8wxFWLomzmCtvwpTZcN03m+cu+2Yx532zWNTrk3HNa7TcQEzyz2ayEm6PmFuuSTX6LmmQaJeshINAxghah0E1nBkzHHhuNWZnsN5530zmQsL7ZoNyii4Js/ic6s4JM9nE2BAUeTvD0NjAb3S24C7c1urguraNRxLh0TS3iNK1rhbXJWvvi/YdXIpkDSoFM6QPByE0MJzXeBRyXrNy3OxXS5LEmISZTBZPmCVDdeLj1d74OS+H3+um/gEXEhDkHo7lmuW8DeWNRv6drD2LSxlVCi7YhT2jWlfdnhHVJ56rtRr6N88zzvGz4CzKOsfPNMvHxIcwgtfjZyHv1F75ca+M74DL2ja4rNWJ8Y8TFNEuf9+DaxthUA2D0QKDyh6GNDtmUBH28vxytI3SynaJc6QgJ8jyZsQ5MToumI3hMYQRSyJD5Rueyb8H5zVtcF4rskaQ4rX/gHTdmfy78vcZc6cwg2ooM3JBikNJmmT5XIgiKjtsfatvlFXfKc+tJEkuGhcCgjcTJyHUBIR5TmORfNMVcZ0Ys6ZNhqTGrGmVRU3XzK9pw4q4Dvl7WPNJSVTkOWZIG8KEOBRGXqP5UBhVAvOm9gy16v5UD2sutzcEo/YG8SZG8zyYUTSFanTN9GMr0HnvJ37jBt0DzNisx+g1rVx89CdC7Mrb5BpdI9VmbNGjQf+Af0fn3Z9gzJ1EsoLolcE8p2g0jZwh4vpgprDpruD/nLZ7b4Jy9N5gUTQYo/YEMT7fI9WEOp+LtU2ZsfLuURPL4zq43K8QGzBlWVwH/4w02qs2ilIkZ8s4aYOpZjK3Zca0wSConh8/QCP/d9J6uv3qUXtIXMBpdyDrmgeZ1fnabqG2I++QLEHjdN5dBHytg9MnrRj1SascJZbtbcdpkzNPI6koATolHQ9Z2AQbZkwznQsYr9hiWXDPFXIDj/XsYe0Y6a8fuTuQEVxQlKToJEJrFE1r9CToCJiO8ptGXCq7h+hLd7Dj8h2czvvFbMdpdN79EZsyYnHy3BgYrgyiXSZhMbeBkecSg2C8MgiG1IGMoDX5+Eij/xyHcEnKKTYII2NnMKfYQHB2B8FRnDvGzOBN0HykuO57+GWWVPGDmeCjRvbNQvgeepn5xvswkpNJHcA48nwgR5SHIfVZagAJH/VONJOnQU/BIcJPJ4mNjAkEjzyfYTYnaXlOa+Lc79Ar2JQeywVvdDbJwpRTLTr3ILz2hQmfjZmBuktDuJAgNoAaMM+VlJutcextHjPffWn0m+0Q7ijKjoiZzmRxHiWE+YhdtM6fiJxT3XGXANWkKKyb1gLYB0c9YUjtz4xXSKw/iYrS/cSc6G8elf3Y+pU9wy29zYbdx5M0koSEJO+4a7qI6brl3LQmXT8dDjsDuDzlnrF+qPuXLYyiFBdUkmR/GLksza0Zryn7wZDaj8fqY31qLH1/NXr076kYvsVHP2LndEjQTU0jyQjRn0liFAX8+ZqE5XzEzgBEnhjNSMjIxazZfWVfZuBYi7W+jOL9lD68RrSc76NX/NbRsRy9J9quHL7DnxHSTQWmY8SOAIGdAXDYEYCua4Q1msv1HcI1pp+busdblOqSE/K+onBfGOTYmxlS+vAY6v14mKXnI0f/mQ4b6OYPY3i0nywp16P9f3WdhCLaj9FniBOnHQQxSVDZB/fFKMg+wwwpvakpgZTeWLf8yQ2Wfr9rWM9UhHOxaH9RQoiEJKbY7sccoqkpf468Ls6lSCxJGM+FTDEqSda8Zkh5mvF6yjNYv+LxR//R/qfRy3VAmP1XU/WK7X6yyPDt/hi23ZcptvsyyqXa8O1+vE7QnD5jOq+72J/LkZg5T8OQ0otRvJ/8FDMkP8VazvXSLw/usdLS50+NHv16Koaun1TLBaN8mSJKjNv9BMkoXzYsyodJazLyug9794CrIMdFe4EkubhQE2LyUxSh3ttTo7Dp9vv+YP/I6BsyLFwSs4/yYYooXy5qH0m5EKV8WKSwRnjvmoy6i/1olwVEUUNyT1nakPwka/n2Cf265T3+3Hn/vYOexrNLRyWSKEmaYrd1Gm/ALnIaX7OP9OH1uOMKLmhI7knSApeflPOWbx/XrVvePdz66W7Wlvf7PxvUyDMTbFcOft9LQ+JceJuPjFDzwfM7J5N8FyR++QlmuPwELm97XPnWi91X/7+KP2xQM/THbh3mEDnwTTflkE8n1lITQyOmsm9OPoeWb3voq470qD21sceZiDe7Ry4L7rbir5L+N9oY4eV6vyQmAAAAAElFTkSuQmCC" InformativeScreenshot="3ead473c692e3b36e3c8980380e74163.jpg" Reference="y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw" Selector="&lt;html app='chrome.exe' title='Employee timecards' /&gt;" Url="https://validator-learn33.cfn.mykronos.com/timekeeping#/timecard" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

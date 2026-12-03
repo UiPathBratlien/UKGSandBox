@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="scJO_VV_p0q7tJ5Wxa4qIQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/timekeeping" DesignTimeRectangle="1853, 243, 35, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Save' tag='BUTTON' type='button' /&gt;" Guid="220950fb-5572-42e9-8aab-fd758217b631" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Employee timecards' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="03e490cac081e7480fc561a0ba124660.jpg" xmlns="">0yeBUJa1VOEaf0dnq1lJ1tg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

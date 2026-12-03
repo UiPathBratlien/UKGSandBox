@@ -1,0 +1,17 @@
+﻿{
+  "Name": "TimeCardOut",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "_uPBRYVDKUaQtymu1LQA9g",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/_uPBRYVDKUaQtymu1LQA9g",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw",
+  "Created": "2026-06-04T04:29:41.1912879Z",
+  "Updated": "2026-06-04T04:51:21.1148206Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

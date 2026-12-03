@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="N0B3r0nBM0uNtmbRjXBAAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/schedule" DesignTimeRectangle="1118, 518, 204, 35" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='pattern-name' idx='4' parentid='schedulePattern.toolbar.contextsel' tag='DIV' /&gt;" Guid="92c968b5-4900-4708-8164-497275cf3c5f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Schedule planner' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b52184271f3f963d120299c88d807b8d.jpg" xmlns="">08LvHHjODz0yBDunjsfgOLA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Mon 601 Tue 602 Wed 6…",
+  "Type": "Element",
+  "Id": "_8cL_EUynkaTcJYmD7MCBQ",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/_8cL_EUynkaTcJYmD7MCBQ",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw",
+  "Created": "2026-06-04T04:22:03.9352055Z",
+  "Updated": "2026-06-04T04:22:03.9352055Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

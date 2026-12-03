@@ -1,0 +1,271 @@
+{
+  "name": "UKGSandbox",
+  "projectId": "c6e07442-38ee-4fd2-9da7-514024bcdb0c",
+  "description": "Test Automation Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.System.Activities": "[26.4.1-preview]",
+    "UiPath.Testing.Activities": "[25.10.2]",
+    "UiPath.UIAutomation.Activities": "[26.5.2026118-dev.555]",
+    "UiPath.WebAPI.Activities": "[2.5.0-preview]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.190.0",
+  "projectVersion": "1.0.234728244",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "86a622cf-dead-47f5-8d0f-854696f705eb",
+        "testCaseType": "TestCase",
+        "fileName": "TestCase.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "0753ee85-5ab0-4119-bbfb-ff3aa1302a95",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "LogOn.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "e23f401e-31e3-45a4-afb4-0b9e2695db02",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "LogOff.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "04d62bf1-1d9d-4684-81cc-b63741ee78de",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Scheduler.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "63531eb3-f084-40a8-b2cc-083892a88037",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Navigate to Scheduler.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "f7ed469f-5e80-411a-b7ca-19f2370f54c3",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "SchedulePlannerSchedule.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "c1936972-17c5-4f99-af66-a14a78a1f675",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TableExtract.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "215ff3c8-e1e6-41d5-bc5e-a9e1884fdd7b",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Timecard.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "3d0d1f0c-814c-4a1b-872c-d89e7cd689cd",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "NavigateTOManageTimecards.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "5d7abaed-2183-45e5-9e3f-a9818d24c716",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TimeCardTable.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "3df6ffa1-64f2-41e7-940b-1a618799a616",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "FillOutTimecard.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "bd33c316-e2b1-4cbf-976f-69b16f137de7",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Validate compliant paid break less than or equal to  20 mins.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "794a6801-62e6-44e5-a01d-fc67bea04eab",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Validate paid break - Timecard.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "2628043f-8351-4db0-941d-8ac00a904d30",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "CleanUP.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "533e5fe6-117d-4572-a440-84a30a7e23fd",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "APiGetToken.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "e8665a90-5df0-402a-b4c8-75c3086d99db",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Create Employee.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "ecf55fd7-d79b-4e05-abe6-e7d913a1c661",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API_Run.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "afae6079-dd53-426f-9f21-d73c96a40c9d",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Create Employee.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "fc4a10e7-3ba9-4611-8571-48b9a91f9a7c",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-BusinessStructure.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "041dd01f-b598-4e8f-b5f0-66d5a9fe4d8e",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Create Schedule.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "69b45c1f-ad6a-4902-b0b8-4166e3de9d16",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-UpdateTimecard.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "2dfadbbe-0a47-4f66-aa96-acaf7cecac78",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Validate Totals.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "bc80d029-3742-4912-9952-f400e0eed748",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-CleanUP.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "fe3b6ef0-2d6a-41ac-abe3-21a0bb74e99a",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Create Employee Form.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7777052a-1230-4dd1-8d21-4b316e4511c4",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Validate Totals - v1.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "d779df9e-8c63-40df-846f-2be82d85dd27",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Validate Totals - v2.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "a523e5b1-af56-4b9c-ad86-844a675622fc",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Validate Totals - v3.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "4e4bfb54-e749-415d-88d1-b25331a5012d",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-Validate Totals - v5.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "bcc25a2d-7068-4e0f-9303-931750d27b21",
+        "dataVariationFilePath": ".variations\\API_Run - Data Driven.json",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API_Run - Data Driven.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "219650dc-5b0e-4c81-af67-1d5d53680323",
+        "dataVariationFilePath": ".variations\\API_Run iN oUT.json",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API_Run iN oUT.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "f9e28dc6-4543-4bcd-b0b1-3e7b9a566f65",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API-UpdateTimecard - More Aug.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

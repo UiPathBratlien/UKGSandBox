@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eK9tqI3giEO2OF510pEVCw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="welcome-eval.ukg.net/u/login" DesignTimeRectangle="808, 500, 320, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='username' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='input c90ff20fb c51b05981' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='                               Username or email                                                            *                             ' aria-labelledby='username-label' name='username' /&gt;" Guid="c58e56fd-395b-4f60-a85d-c4c7ef963da8" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UKG | Sign in' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="808, 412, 320, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='c410da512 c834064c5' aaname='Welcome, come on in!' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Welcome, come on in!' /&gt;" Guid="0b3727bf-515b-453a-9779-35f4b32670e8" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="204f86161f2a8c313b3418da80c7c22b.jpg" xmlns="">0TXiQh7RpTEmpxBNtU-xHKA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

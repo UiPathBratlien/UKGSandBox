@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edit tiles",
+  "Type": "Element",
+  "Id": "yQULuVKUz0q8L4zYZ11Bcg",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/yQULuVKUz0q8L4zYZ11Bcg",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/cR4bwnQqW0WAg2EJEP5U5A",
+  "Created": "2026-06-03T23:49:00.9657737Z",
+  "Updated": "2026-06-03T23:49:00.9657737Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

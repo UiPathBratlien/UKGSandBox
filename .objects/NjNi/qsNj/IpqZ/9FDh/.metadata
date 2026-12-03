@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Pattern Template",
+  "Type": "Element",
+  "Id": "9FDhfhIdQkegqA3cBO-yig",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/9FDhfhIdQkegqA3cBO-yig",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T04:04:15.1690576Z",
+  "Updated": "2026-06-04T04:04:15.1690576Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

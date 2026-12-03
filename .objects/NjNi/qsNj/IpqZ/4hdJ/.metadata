@@ -1,0 +1,14 @@
+﻿{
+  "Name": "End Time",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "4hdJyscUSkWbbHUxGJzelw",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/4hdJyscUSkWbbHUxGJzelw",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T02:11:23.1169998Z",
+  "Updated": "2026-06-04T02:11:23.1169998Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

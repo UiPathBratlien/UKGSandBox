@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Start Time",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "MnsE0R_y3UWH590ARgz3iA",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/MnsE0R_y3UWH590ARgz3iA",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T02:10:44.7669632Z",
+  "Updated": "2026-06-04T02:10:44.7669632Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

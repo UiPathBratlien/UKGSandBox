@@ -1,0 +1,13 @@
+﻿{
+  "Name": "DayOfWeekTuesday",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "1eb39SCPQUa6_YtpImCKNQ",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/1eb39SCPQUa6_YtpImCKNQ",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/IpqZurcwZkGIIm_iNAU9Tg",
+  "Created": "2026-06-04T02:40:25.6895959Z",
+  "Updated": "2026-06-04T02:40:25.6895959Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

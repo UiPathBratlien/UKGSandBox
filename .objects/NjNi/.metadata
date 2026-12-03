@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Chrome UKG Sign Out",
+  "Type": "App",
+  "Id": "NjNiz50Rp0-SEGqxdKC2OA",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/NjNiz50Rp0-SEGqxdKC2OA",
+  "Created": "2026-06-04T00:07:41.4285076Z",
+  "Updated": "2026-06-04T00:08:59.4245349Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

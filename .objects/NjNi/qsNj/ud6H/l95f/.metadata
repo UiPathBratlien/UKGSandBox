@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign Out",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "l95fQHjQuECvBJ4MfAGHvg",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/l95fQHjQuECvBJ4MfAGHvg",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/ud6Hz5jjWEe10JHxrsWuCQ",
+  "Created": "2026-06-04T00:08:06.5139173Z",
+  "Updated": "2026-06-04T00:08:06.5139173Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

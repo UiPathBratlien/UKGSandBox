@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="65jx2C-z_Uubp-y0Xd_R1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/wfd/home" DesignTimeRectangle="32, 645, 241, 24" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Time administration' aria-role='button' tag='UKG-NAV-ITEM' /&gt;&lt;webctrl class='nav-item-text' shadowhostid='-1020_link' tag='DIV' /&gt;" Guid="cf7f6840-aa8f-416c-8f00-13875150f190" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Time overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="467e6b55c47d14518db328cefeacb5cb.jpg" xmlns="">0dlZSIUbpiU6ytpkqzbqeJg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

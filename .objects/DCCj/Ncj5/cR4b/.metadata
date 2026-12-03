@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome UKG  Sign in",
+  "Type": "Screen",
+  "Id": "cR4bwnQqW0WAg2EJEP5U5A",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/cR4bwnQqW0WAg2EJEP5U5A",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/Ncj5KGjxRkuAJDueFoWrEg",
+  "Created": "2026-06-03T23:34:03.3931975Z",
+  "Updated": "2026-06-03T23:34:03.3931975Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

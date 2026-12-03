@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JOrPBLvPnEeA9kWuXfqzEg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="validator-learn33.cfn.mykronos.com/wfd/home" DesignTimeRectangle="1882, 207, 20, 20" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='unified-nav-header-user-account-menu-button' tag='UKG-BUTTON' /&gt;&lt;webctrl shadowhostid='unified-nav-header-user-account-menu-button' tag='UKG-ICON' /&gt;&lt;webctrl idx='2' shadowhostid='' tag='path' /&gt;" Guid="2a3150e1-4a8c-4654-8faf-ba4891c0146d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Time overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0c9e1b1d475137f448f79b5e84440474.jpg" xmlns="">0V_iF00ql3EWQUCZ-0GGNRg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

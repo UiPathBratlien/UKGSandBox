@@ -1,0 +1,17 @@
+﻿{
+  "Name": "TimeCardIn",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Lzn5B4uhQk2aHeUXnfdspA",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/Lzn5B4uhQk2aHeUXnfdspA",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw",
+  "Created": "2026-06-04T04:28:54.9951273Z",
+  "Updated": "2026-06-04T04:51:07.1796551Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

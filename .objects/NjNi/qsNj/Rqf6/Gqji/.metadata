@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SPAN 0_inpunch",
+  "Type": "Element",
+  "Id": "Gqji79dEVkuiL3ILZ5RMZw",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/Gqji79dEVkuiL3ILZ5RMZw",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/Rqf6JPr0_E-wFeSz9g7DSw",
+  "Created": "2026-06-04T04:23:03.6138909Z",
+  "Updated": "2026-06-04T04:23:03.6138909Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

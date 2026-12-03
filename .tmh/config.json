@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://staging.uipath.com/uipathlabstestcloud/playground/testmanager_/",
+  "defaultProject": {
+    "id": "0915a51f-00b8-0000-d78d-0b49b9b97876",
+    "name": "Bratlien-Pro WorkForce",
+    "key": "BPW"
+  }
+}

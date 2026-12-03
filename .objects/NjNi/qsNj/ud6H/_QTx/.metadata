@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Team plan",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "_QTx8wQstUCI7efRTOd9cQ",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/_QTx8wQstUCI7efRTOd9cQ",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/ud6Hz5jjWEe10JHxrsWuCQ",
+  "Created": "2026-06-04T01:29:50.3964172Z",
+  "Updated": "2026-06-04T01:29:50.3964172Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

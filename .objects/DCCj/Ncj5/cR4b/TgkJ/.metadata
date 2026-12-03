@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Welcome, come on in!",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "TgkJMcZmS0munRHZ4TiE9w",
+  "Reference": "y0NRD86paUevHWA3L8qA8w/TgkJMcZmS0munRHZ4TiE9w",
+  "ParentRef": "y0NRD86paUevHWA3L8qA8w/cR4bwnQqW0WAg2EJEP5U5A",
+  "Created": "2026-06-03T23:35:13.541231Z",
+  "Updated": "2026-06-03T23:35:13.541231Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.5.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.3.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
